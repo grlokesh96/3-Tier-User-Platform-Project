@@ -1,0 +1,30 @@
+# Code ownership and review responsibilities
+
+# Default owners for everything in the repository
+* @grlokesh96
+
+# Presentation tier (client/)
+/client/ @grlokesh96
+
+# Application tier (server/)
+/server/ @grlokesh96
+
+# Kubernetes deployment manifests
+/k8-manifests/ @grlokesh96
+
+# CI/CD pipelines
+/.github/workflows/ @grlokesh96
+
+# Docker image build
+/Dockerfile @grlokesh96
+
+# Project governance and documentation
+/GOVERNANCE.md @grlokesh96
+/MAINTAINERS.md @grlokesh96
+/CODEOWNERS @grlokesh96
+/SECURITY.md @grlokesh96
+/CONTRIBUTING.md @grlokesh96
+/CODE_OF_CONDUCT.md @grlokesh96
+/SUPPORT.md @grlokesh96
+/CHANGELOG.md @grlokesh96
+/LICENSE @grlokesh96
